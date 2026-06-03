@@ -1,0 +1,6 @@
+numpy
+fastapi
+uvicorn
+matplotlib
+temporalio
+requests
